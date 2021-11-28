@@ -1,0 +1,25 @@
+# Stocks by Steve
+Developed by: Zakaria Muhammad, Dylan Fox, Arsalan Karamat, Christian Skinner
+
+# Problem
+There is a significant disparity between the amount of people who are knowledgeable in investing and those who are not. There are about 61% of white families, 34% of black families, and 24% of Hispanic families that own some sort of stock. It's become apparent in the last several years that investing, making your money work for you, can be the key factor that creates generational wealth and significantly help families long-term. As the statistics above prove, there is a noticeable lack of individuals investing in the stock market -- specifically among minority families. 
+
+# Solution
+We at Stocks by Steve believe that the best way to create lasting generational wealth is to invest for the future, one dollar at a time.
+<br><br>Steve is a tool aimed at helping first-time investors navigate the daunting task of understanding the stock market. Steve, uses Natural Language Processing to provide a human-like interaction for its users to walk them through investing for their future. 
+Once Steve determines potential options for the user, it analyzes the sentiment surrounding the most recent Twitter Tweets concerning those options. It presents the results of a time series forecasting model to predict the future price of the stocks. 
+From there, the user can choose which stock they would like to invest in.
+
+# Motivation
+The motivation for Steve stemmed from the fact that getting started with investing can prove to be a complicated task. Steve provides an efficient solution for users to learn about types of investing and increase their financial literacy. 
+Specifically, Steve is aimed to disrupt the financial investment market by democratizing investing knowledge to help lower-income individuals. Often, a low financial literacy correlates with lower income and more significant economic disparity. By providing a way for these users to understand the stock market and choose potential options, they will increase their literacy and build generational wealth and help push the economy further for a better future.
+
+# Steve
+
+# Sentiment Analysis + Twitter API
+
+# Time Series Forecasting
+
+# Stocks by Steve
+ 
+
