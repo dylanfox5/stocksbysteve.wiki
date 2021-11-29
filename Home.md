@@ -17,6 +17,9 @@ Specifically, Steve is aimed to disrupt the financial investment market by democ
 # Steve
 
 # Sentiment Analysis + Twitter API
+Once Steve uses Natural Language Processing to narrow down potential stock options for the user, we can take that a step further. Because Stocks by Steve is an application aimed at helping those with little investing knowledge, it's crucial to provide a plethora of information for the user to make their own educated decision. 
+
+This is where 
 
 # Time Series Forecasting
 
