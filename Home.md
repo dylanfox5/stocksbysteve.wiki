@@ -36,6 +36,7 @@ Now that we have our dataset populated with Tweets, we can move into the analyzi
 From here, we can store this information in our Azure Database. We configured this Python script to run once a day and write to the database with the updated Tweets and sentiment. When the user converses with Steve, the application will pull the applicable stocks from the database that the chatbot decided were worthwhile stock options for the user. 
 
 # Time Series Forecasting
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture1.png)
 
 # Stocks by Steve
 
