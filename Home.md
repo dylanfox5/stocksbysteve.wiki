@@ -31,6 +31,10 @@ With access to the Twitter database, we can now search the most recent Tweets th
 
 Now that we have our dataset populated with Tweets, we can move into the analyzing the sentiment of each one. The Python library, VaderSentiment, provided a quick and easy way to calculate the positive, neutral, negative, and total compounded sentiment for each Tweet. We chose VaderSentiment specifically because it specializes in the sentiment depicted in social media posts. After calculating the sentiment, we now have a dataset populated with the compounded sentiment for each Tweet.
 
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/sentiment.png)
+
+From here, we can store this information in our Azure Database. We configured this Python script to run once a day and write to the database with the updated Tweets and sentiment. When the user converses with Steve, the application will pull the applicable stocks from the database that the chatbot decided were worthwhile stock options for the user. 
+
 # Time Series Forecasting
 
 # Stocks by Steve
