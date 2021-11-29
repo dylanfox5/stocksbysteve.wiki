@@ -27,6 +27,10 @@ To implement this, we started by accumulating our dataset of Twitter posts (Twee
 
 With access to the Twitter database, we can now search the most recent Tweets that pertain to a certain query. Thus, we can search for the most recent Tweets that mention the potential stocks. Once we accomplish this, our dataset will look as below.
 
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/tweets.png)
+
+Now that we have our dataset populated with Tweets, we can move into the analyzing the sentiment of each one. The Python library, VaderSentiment, provided a quick and easy way to calculate the positive, neutral, negative, and total compounded sentiment for each Tweet. We chose VaderSentiment specifically because it specializes in the sentiment depicted in social media posts. After calculating the sentiment, we now have a dataset populated with the compounded sentiment for each Tweet.
+
 # Time Series Forecasting
 
 # Stocks by Steve
