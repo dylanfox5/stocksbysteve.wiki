@@ -38,14 +38,18 @@ From here, we can store this information in our Azure Database. We configured th
 # Time Series Forecasting
 
 # Stocks by Steve
+
 Initially the user will be directed towards the profile creation page.
+
 ![create profile](https://github.com/dylanfox5/stocksbysteve/blob/main/images/CreateProfile.png)
 
 After creating the profile, the user will land at the let's get started page and our AI chat bot "Steve" will take over. Steve will be able to help direct the user to the different stock options available by asking a few questions about the type of stocks, volatility, restrictions and amount wanting to invest.
+
 ![lets get started](https://github.com/dylanfox5/stocksbysteve/blob/main/images/GetStarted.png)
 ![Steve 1](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Steve_1.png)
 ![Steve 2](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Steve_2.png)
 
 After Steve has enough information about what kind of stocks the user is interested in, they will be directed to a dashboard with the suggested stocks providing information on future stock price via time series forecasting and Twitter tweets sentiment analysis about the stocks.
+
 ![web app 1](https://github.com/dylanfox5/stocksbysteve/blob/main/images/WebApp_1.png)
 ![web app 2](https://github.com/dylanfox5/stocksbysteve/blob/main/images/WebApp_2.png)
