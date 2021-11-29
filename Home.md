@@ -21,7 +21,9 @@ Once Steve uses Natural Language Processing to narrow down potential stock optio
 
 This is where sentiment analysis can provide an edge for the user. By aggregating the most recent Twitter posts that pertain to a specific stock, users will be able to see how other individuals feel about the stock. As a beginning investor, this is super helpful because you are able to learn specifics about what makes the stock holders happy, or sad, and how that affects the stock price. 
 
-To implement this, we started by accumulating our dataset of Twitter posts (Tweets). To establish access to these Tweets, we needed to create a Twitter Develop account and connect to the Twitter API. This simply included a few administrative tasks and a few lines of code. 
+To implement this, we started by accumulating our dataset of Twitter posts (Tweets). To establish access to these Tweets, we needed to create a Twitter Develop account and connect to the Twitter API. This simply included a few administrative tasks and a few lines of code. Python has a library specifically made for this, Tweepy. This provided a quick and easy way to access the Twitter API.
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/twitter-auth.png)
 
 # Time Series Forecasting
 
