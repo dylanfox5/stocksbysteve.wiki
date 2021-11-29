@@ -62,7 +62,10 @@ The layout of the web app dashboard is as follows -
 # Web App Stack
 
 Backend: Express JS node server that connects to the database
-Routes: '/sentiment_analysis' - takes query params and retrieves stock list from StockList table and then takes the stocks and retrieves the sentiment analysis data from the StockSentiment table
+Routes: 
+
+'/sentiment_analysis' - takes query params and retrieves stock list from StockList table and then takes the stocks and retrieves the sentiment analysis data from the StockSentiment table
+
 '/time_series_forecast' - takes query params and retrieves stock list from StockList table and then takes the stocks and retrieves the time series forecast data from the StockValues table
 
 Frontend: React JS UI to display the data retrieved by the backend server
