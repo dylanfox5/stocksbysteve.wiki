@@ -69,3 +69,5 @@ Routes:
 '/time_series_forecast' - takes query params and retrieves stock list from StockList table and then takes the stocks and retrieves the time series forecast data from the StockValues table
 
 Frontend: React JS UI to display the data retrieved by the backend server
+
+The Steve chat bot will construct a url with query params appended based off of the users suggestion. When the link is clicked, it will call the backend server to retrieve the stocks/ stock values/ tweet sentiment. With that data it will display a dashboard with Stock Cards, Stock Value Graphs, and Tweet Sentiment tables.
