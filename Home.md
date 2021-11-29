@@ -23,7 +23,9 @@ This is where sentiment analysis can provide an edge for the user. By aggregatin
 
 To implement this, we started by accumulating our dataset of Twitter posts (Tweets). To establish access to these Tweets, we needed to create a Twitter Develop account and connect to the Twitter API. This simply included a few administrative tasks and a few lines of code. Python has a library specifically made for this, Tweepy. This provided a quick and easy way to access the Twitter API.
 
-![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/twitter-auth.png)
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/auth.png)
+
+With access to the Twitter database, we can now search the most recent Tweets that pertain to a certain query. Thus, we can search for the most recent Tweets that mention the potential stocks. Once we accomplish this, our dataset will look as below.
 
 # Time Series Forecasting
 
