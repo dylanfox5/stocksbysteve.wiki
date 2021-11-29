@@ -51,5 +51,15 @@ After creating the profile, the user will land at the let's get started page and
 
 After Steve has enough information about what kind of stocks the user is interested in, they will be directed to a dashboard with the suggested stocks providing information on future stock price via time series forecasting and Twitter tweets sentiment analysis about the stocks.
 
+The layout of the web app dashboard is as follows - 
+1. The top portion is will provide name of the stocks suggested
+2. The middle portion will be the time series forecast of the stock prices (color coordinated)
+3. the bottom portion will be the sentiment analysis of twitter tweets (color coordinated)
+
 ![web app 1](https://github.com/dylanfox5/stocksbysteve/blob/main/images/WebApp_1.png)
 ![web app 2](https://github.com/dylanfox5/stocksbysteve/blob/main/images/WebApp_2.png)
+
+# Web App Stack
+
+Backend: Express JS node server that connects to the database
+Frontend: React JS UI to display the data retrieved by the backend server
