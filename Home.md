@@ -52,11 +52,15 @@ It has 6 columns which are basically 'High', 'Low', 'Open', 'Close', 'Volume', '
 Lets plot the historical closing prices of the 4 different stocks selected. 
 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture2.png)
+
 Now let's plot the total volume of stock being traded each day.
+
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture3.png)
 Now that we've seen the visualizations for the closing price and the volume traded each day, let's go ahead and calculate the moving average for the stock. Moving averages for stocks are important measure, they smoothen out any uncertainties and helps to visualize in an effective manner.
+
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture4.png)
 We found moving average for 10, 20 and 50 days and plotted them in a single graph. 
+
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture5.png)
 What was the daily return of the stock on average? 
 Now that we've done some baseline analysis, let's go ahead and dive a little deeper. We're now going to analyze the risk of the stock. To do so we'll need to take a closer look at the daily changes of the stock, and not just its absolute value. Let's go ahead and use pandas to retrieve the daily returns for the Apple stock.
