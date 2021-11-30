@@ -45,6 +45,37 @@ From here, we can store this information in our Azure Database. We configured th
 # Time Series Forecasting
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture1.png)
 
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture2.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture3.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture4.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture5.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture6.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture7.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture8.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture9.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture10.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture11.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture12.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture13.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture14.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture15.png)
+
+![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture16.png)
+
+
 # Stocks by Steve
 
 Initially the user will be directed towards the profile creation page.
