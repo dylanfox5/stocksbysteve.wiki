@@ -47,6 +47,7 @@ Import all the required python libraries
 Last 1 year stocks data is read using DataReader function from the yahoo finance URL. 
 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture1.png)
+
 It has 6 columns which are basically 'High', 'Low', 'Open', 'Close', 'Volume', 'Adj Close', 'company_name'.
 #Exploratory Data Analysis: 
 Lets plot the historical closing prices of the 4 different stocks selected. 
@@ -56,46 +57,65 @@ Lets plot the historical closing prices of the 4 different stocks selected.
 Now let's plot the total volume of stock being traded each day.
 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture3.png)
+
 Now that we've seen the visualizations for the closing price and the volume traded each day, let's go ahead and calculate the moving average for the stock. Moving averages for stocks are important measure, they smoothen out any uncertainties and helps to visualize in an effective manner.
 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture4.png)
+
 We found moving average for 10, 20 and 50 days and plotted them in a single graph. 
 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture5.png)
+
 What was the daily return of the stock on average? 
 Now that we've done some baseline analysis, let's go ahead and dive a little deeper. We're now going to analyze the risk of the stock. To do so we'll need to take a closer look at the daily changes of the stock, and not just its absolute value. Let's go ahead and use pandas to retrieve the daily returns for the Apple stock.
 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture6.png)
+
 We have used pct_change() function to calculate the percentage change over certain time period. 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture7.png)
+
 Plotting percentage change in stocks on histogram, to visualize the trend.
 What was the correlation between different stocks closing prices?
 Now what if we wanted to analyze the returns of all the stocks in our list? Let's go ahead and build a DataFrame with all the ['Close'] columns for each of the stocks dataframes. Now that we have all the closing prices, let's go ahead and get the daily return for all the stocks, like we did for the Apple stock.
 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture8.png)
+
 Now we can compare the daily percentage return of two stocks to check how correlated. So now we can see that if two stocks are perfectly (and positively) correlated with each other a linear relationship between its daily return values should occur.
 Seaborn and pandas make it very easy to repeat this comparison analysis for every possible combination of stocks in our technology stock ticker list. We can use sns.pairplot() to automatically create this plot.
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture9.png)
+
 There exists a strong positive correlation between stocks such as AMZN, GOOGLE, MSFT and AAPL.
 Using a correlation matrix it will be more clear of how strongly are the stocks correlated.
 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture10.png)
+
 Just like we suspected in our PairPlot we see here numerically and visually that Microsoft and Amazon had the strongest correlation of daily stock return. It's also interesting to see that all the technology comapnies are positively correlated.
+
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture11.png)
+
 How much value do we put at risk by investing in a particular stock?
 There are many ways we can quantify risk, one of the most basic ways using the information we've gathered on daily percentage returns is by comparing the expected return with the standard deviation of the daily returns.
 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture12.png)
+
 So MSFT has a lower risk and higher expected return. 
+
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture13.png)
 
+
 # USing LSTM for predicting stock prices
+
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture14.png)
+
 Take Apple 10 years historical values, and run a LSTM model. 
 Predicted closing price of APPLE. Calculating RMSE which is the difference between actual and predicted can give us better understanding on how the model performed. 
+
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture15.png)
+
 # Using FB Prophet to Predict stock prices 
+
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture16.png)
+
 You have to provide the time interval for your model to predict the values. Calling the model.fit is pretty simple to execute. It also uses a make_future_dataframe method 
 
 # Stocks by Steve
