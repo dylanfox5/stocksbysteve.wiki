@@ -95,24 +95,25 @@ Just like we suspected in our PairPlot we see here numerically and visually that
 
 How much value do we put at risk by investing in a particular stock?
 There are many ways we can quantify risk, one of the most basic ways using the information we've gathered on daily percentage returns is by comparing the expected return with the standard deviation of the daily returns.
+So MSFT has a lower risk and higher expected return. 
 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture12.png)
 
-So MSFT has a lower risk and higher expected return. 
+# USing LSTM for predicting stock prices
 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture13.png)
 
-
-# USing LSTM for predicting stock prices
 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture14.png)
 
 Take Apple 10 years historical values, and run a LSTM model. 
 Predicted closing price of APPLE. Calculating RMSE which is the difference between actual and predicted can give us better understanding on how the model performed. 
 
+# Using FB Prophet to Predict stock prices 
+
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture15.png)
 
-# Using FB Prophet to Predict stock prices 
+
 
 ![](https://github.com/dylanfox5/stocksbysteve/blob/main/images/Picture16.png)
 
