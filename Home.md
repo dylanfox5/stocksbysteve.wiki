@@ -15,6 +15,13 @@ The motivation for Steve stemmed from the fact that getting started with investi
 Specifically, Steve is aimed to disrupt the financial investment market by democratizing investing knowledge to help lower-income individuals. Often, a low financial literacy correlates with lower income and more significant economic disparity. By providing a way for these users to understand the stock market and choose potential options, they will increase their literacy and build generational wealth and help push the economy further for a better future.
 
 # Steve
+To create the conversation between user and application, we decided to use the IBM Watson Assistant service. This provided an interface to easily and quickly determine the flow of our conversation. 
+
+This proved to be a critical step in our project. In order to make this process easy for the user, we needed to be sure to walk the user through the conversation, step by step. 
+
+In order to determine the sort of investing the user would like to pursue, Steve will ask the user a series of questions. For example, the level of volatility preferred and the preferred business sector of stocks. This will help narrow down potential options for the user. Once the options are narrowed down, Steve will select 2-3 stocks that align closest with the user's preferences. 
+
+At this point, Steve will communicate with the web application to query the necessary data from the database. For example, if Cloudflare, Amazon, and Microsoft were narrowed down by Steve, then the web application will query the database for the information regarding those stocks. From here, Steve has accomplished its mission. The web application will continue to graph and display the time series forecasting prediction and Twitter posts with the calculated sentiment. 
 
 # Sentiment Analysis + Twitter API
 Once Steve uses Natural Language Processing to narrow down potential stock options for the user, we can take that a step further. Because Stocks by Steve is an application aimed at helping those with little investing knowledge, it's crucial to provide a plethora of information for the user to make their own educated decision. 
